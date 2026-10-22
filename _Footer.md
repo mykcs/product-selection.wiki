@@ -1,1 +1,1 @@
-This Wiki is a reader layer. Canonical project truth remains in [mykcs/apple-watch-series-12-price-compare](https://github.com/mykcs/apple-watch-series-12-price-compare).
+本 Wiki 为公开阅读导航。产品范围与维护规则请以 [mykcs/product-selection](https://github.com/mykcs/product-selection) 的当前 README、各商品页面及已注明日期的证据为准；商品实时价格请在购买前核实。
