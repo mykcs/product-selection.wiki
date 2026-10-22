@@ -24,7 +24,7 @@
 
 **Repository role:** public, static multi-category product-selection website.
 
-- [Current Wish](https://github.com/mykcs/product-selection/blob/main/docs/wish/LATEST.md) — currently emphasizes Apple purchase comparisons; the README owns the complete current multi-category scope.
+- [Current Wish](https://github.com/mykcs/product-selection/blob/main/docs/wish/LATEST.md) — product-selection intent for Osprey backpacks, Apple Watch, iPhone and Mac; the README owns the current scope and route list.
 - [Current Dev](https://github.com/mykcs/product-selection/blob/main/docs/dev/LATEST.md) — validation and deployment responsibilities.
 - [AGENTS.md](https://github.com/mykcs/product-selection/blob/main/AGENTS.md) — repository Agent entrypoint.
 - [[Wish and Dev]] — project ownership and maintenance explanation.

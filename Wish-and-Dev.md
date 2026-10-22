@@ -6,7 +6,7 @@
 
 ## Wish：我们想帮助访客做什么？
 
-- [当前 Wish 文件](https://github.com/mykcs/product-selection/blob/main/docs/wish/LATEST.md) 仍着重描述 Apple 设备的同条件比较；不要因此忽略 [README](https://github.com/mykcs/product-selection/blob/main/README.md) 已明确的 Osprey 等产品范围。
+- [当前 Wish 文件](https://github.com/mykcs/product-selection/blob/main/docs/wish/LATEST.md) 记录 Osprey 背包、Apple Watch、iPhone 与 Mac 的选购目标；当前产品范围和页面清单以 [README](https://github.com/mykcs/product-selection/blob/main/README.md) 为准。
 - 不应将历史或静态价格当作实时行情；配置、地区、税费、汇率以及购买资格要标明来源和日期。
 - [Osprey 系列价格证据及维护规则](https://github.com/mykcs/product-selection/blob/main/docs/decisions/2026-10-14-osprey-series-us-prices.md) 属于当前对应品类事实，不要把价格手抄到本 Wiki。
 
